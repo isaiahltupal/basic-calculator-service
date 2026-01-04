@@ -1,0 +1,18 @@
+{
+  "name": "calculator_service",
+  "version": "1.0.0",
+  "description": "calculator service",
+  "main": "index.js",
+  "scripts": {
+    "test": "test calculator"
+  },
+  "keywords": [
+    "calculator"
+  ],
+  "author": "Isaiah Tupal",
+  "license": "ISC",
+  "dependencies": {
+    "express.js": "^1.0.0",
+    "node.js": "^0.0.1-security"
+  }
+}
